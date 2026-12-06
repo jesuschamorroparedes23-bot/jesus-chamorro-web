@@ -1,0 +1,33 @@
+JESÚS CHAMORRO — PÁGINA WEB NUEVA Y CORREGIDA
+================================================
+
+Esta versión está construida desde cero con HTML, CSS y JavaScript.
+NO usa React, Vite, Node.js ni npm.
+
+PASOS PARA ABRIRLA
+1. Descomprime el ZIP.
+2. Entra en la carpeta jesus-chamorro-web-nueva.
+3. Haz doble clic en index.html.
+4. Se abrirá en Chrome o tu navegador predeterminado.
+
+PARA EDITAR EN VISUAL STUDIO CODE
+1. Abre la carpeta jesus-chamorro-web-nueva en VS Code.
+2. Modifica index.html para cambiar los textos, y styles.css para cambiar el diseño.
+3. Guarda y recarga la página en Chrome.
+
+ARCHIVOS
+- index.html: contenido completo de la página
+- styles.css: estilos, diseño adaptable y animaciones
+- app.js: menú, animaciones y gráficos interactivos
+- history.js: historial de 223 cierres desde el CSV de una cuenta DEMO
+
+IMPORTANTE
+- Los resultados DEMO NO son beneficios de una PAMM real ni una auditoría independiente.
+- Los porcentajes de Myfxbook mostrados proceden de las capturas compartidas.
+- Las métricas de balance proceden de las operaciones cerradas del CSV.
+- La fotografía profesional y el enlace público Myfxbook están pendientes.
+- Los valores de Stop Out, comisiones y condiciones de una futura PAMM deben verificarse con el broker.
+- NO se reciben depósitos mediante esta página.
+- Las tipografías externas requieren conexión a Internet, pero la web funciona sin ellas.
+
+ACTUALIZACIÓN: Se eliminó el recuadro Estado de verificación y se añadió el contacto pammchamorro@gmail.com. Los datos permanecen identificados como demo.
